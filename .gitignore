@@ -1,0 +1,42 @@
+# Rust build output
+/target/
+/**/target/
+
+# Local application data
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# Windows build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.pdb
+*.ilk
+*.obj
+*.pch
+*.idb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# IDE and editor files
+.vs/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/

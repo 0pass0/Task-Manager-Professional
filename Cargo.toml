@@ -1,0 +1,20 @@
+[workspace]
+members = ["crates/taskmanager-app", "crates/taskmanager-core", "crates/taskmanager-timeshim"]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+license = "LicenseRef-PolyForm-Shield-1.0.0"
+license-file = "LICENSE"
+rust-version = "1.95"
+
+[workspace.dependencies]
+thiserror = "1.0"
+
+# The binary is the product: one file, no runtime dependencies. Fat LTO and a single codegen
+# unit give the smallest and fastest build, and stripping symbols keeps the mapped image small.
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = "symbols"
