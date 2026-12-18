@@ -4,7 +4,7 @@ A Task Manager replacement for Windows, written in Rust. It shows more about the
 built-in tool, it can show per-process detail, system counters, hardware readings, network connections, stored
 history and diagnostics.
 
-Windows 10 and 11 are the currently supported OSes.
+Windows 10 and 11 are the currently supported Operating Systems.
 
 
 ## What works
